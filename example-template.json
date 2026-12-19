@@ -1,0 +1,17 @@
+{
+  "name": "ProjectStructureValidator",
+  "folders": [
+    { "name": ".git", "allowExtraItems": true },
+    {
+      "name": "ProjectStructureValidator",
+      "allowExtraItems": true,
+      "files": [ "*.csproj", "App.xaml", "App.xaml.cs", "*Window.xaml" ]
+    },
+    {
+      "name": "ProjectStructureValidator.Tests",
+      "allowExtraItems": true,
+      "files": [ "*.csproj", "*Tests.cs" ]
+    }
+  ],
+  "files": [ ".gitignore", "LICENSE", "*.slnx", "example-template.json" ]
+}

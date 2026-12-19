@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ProjectStructureValidator.Tests/ProjectStructureValidator.Tests.csproj" />
+  <Project Path="ProjectStructureValidator/ProjectStructureValidator.csproj" />
+</Solution>
